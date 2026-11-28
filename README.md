@@ -1,0 +1,9 @@
+
+.venv/
+__pycache__/
+node_modules/
+dist/
+.env
+.ipynb_checkpoints/
+db.sqlite3
+
